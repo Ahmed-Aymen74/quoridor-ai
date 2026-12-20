@@ -1,0 +1,5 @@
+search,avg_nodes_per_move,avg_seconds,nodes_vs_minimax,reduction
+Minimax (no pruning),4120,0.69,100.0%,1.0x
+Alpha-beta,576,0.20,14.0%,7.2x
+Alpha-beta + move ordering,341,0.18,8.3%,12.1x
+Alpha-beta + ordering + TT,341,0.17,8.3%,12.1x
