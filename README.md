@@ -4,8 +4,8 @@ A complete Python implementation of **Quoridor** with a Pygame GUI and a compute
 opponent built on classical search: minimax, alpha-beta pruning, iterative deepening
 and a hand-designed evaluation function. All bonus features are included.
 
-> Demo video: **<PASTE LINK HERE>**  
-> Team: **<names + IDs>**
+> Demo video: 
+> Team:
 
 ![menu](docs/screenshots/01_menu.png)
 ![vs hard](docs/screenshots/03_vs_hard.png)
