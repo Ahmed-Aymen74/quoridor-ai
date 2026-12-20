@@ -1,0 +1,66 @@
+ .   .   .   .   .   .   .   .   . 
+        --- ---         --- ---    
+ .   .   2   .   .   .   .   .   . 
+                        --- ---    
+ .   .   .   .   .   .   .   .   . 
+                                   
+ .   .   .   .   . | .   .   .   . 
+                                   
+ .   .   .   .   . | .   .   .   . 
+                                   
+ .   .   .   .   1   .   .   .   . 
+                                   
+ .   .   . | .   .   .   .   .   . 
+                            --- ---
+ .   .   . | .   .   .   .   .   . 
+    --- ---             --- ---    
+ .   .   .   .   .   .   .   .   . 
+
+Player 1 to move; shortest paths (5, 8), walls left [6, 6]
+  default weights {'path': 10.0, 'walls': 2.0, 'mobility': 0.5} -> move pawn to row 4, col 4  (value 22.5)
+  walls = 0.0  others default       -> place horizontal wall at (r=1, c=2)  (value 21.0)
+
+ .   .   .   .   .   .   .   .   . 
+                                   
+ 2   .   .   . | .   .   .   .   . 
+                                   
+ .   .   .   . | .   .   .   .   . 
+                                   
+ .   .   .   .   .   .   .   .   . 
+                    --- ---        
+ .   .   .   .   .   .   . | .   . 
+                                   
+ .   1   .   .   .   .   . | .   . 
+                                   
+ .   .   .   .   .   .   .   . | . 
+    --- ---                        
+ .   .   .   .   .   .   .   . | . 
+                                   
+ .   .   .   .   .   .   .   .   . 
+
+Player 1 to move; shortest paths (5, 7), walls left [7, 8]
+  default weights {'path': 10.0, 'walls': 2.0, 'mobility': 0.5} -> move pawn to row 4, col 1  (value 46.5)
+  walls = 0.0  others default       -> place horizontal wall at (r=1, c=0)  (value 50.5)
+
+ .   .   2   .   .   .   .   .   . 
+--- ---         --- ---            
+ .   .   .   .   .   .   . | .   . 
+--- ---         --- ---            
+ .   .   .   .   .   .   . | .   . 
+                                   
+ .   .   .   .   .   .   .   .   . 
+                                   
+ .   .   .   .   .   .   .   .   . 
+                                   
+ .   .   .   .   .   .   .   . | . 
+--- ---                            
+ .   .   .   .   .   .   .   . | . 
+                                   
+ .   .   .   .   .   .   .   .   . 
+                                   
+ .   .   .   .   .   .   1   .   . 
+
+Player 2 to move; shortest paths (8, 8), walls left [7, 6]
+  default weights {'path': 10.0, 'walls': 2.0, 'mobility': 0.5} -> move pawn to row 1, col 2  (value -12.0)
+  walls = 0.0  others default       -> place horizontal wall at (r=7, c=5)  (value -9.5)
+
