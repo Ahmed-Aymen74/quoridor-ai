@@ -6,7 +6,10 @@ and a hand-designed evaluation function. All bonus features are included.
 
 > Demo video: https://drive.google.com/file/d/1OBy9u-iKn5UJMiFZSn-X-FmRR1g5mHGA/view?usp=drive_link
 > 
-> Team: Ahmed Ayman Ismael  2200853 Eyad Wael Ghanem  2201572 Karim Bakr Ragab  2200329 Mohamed Alaa Shawky  2200289
+> Team: Ahmed Ayman Ismael  2200853
+>  Eyad Wael Ghanem  2201572
+>  Karim Bakr Ragab  2200329
+>  Mohamed Alaa Shawky  2200289
 
 
 ![menu](docs/screenshots/01_menu.png)
