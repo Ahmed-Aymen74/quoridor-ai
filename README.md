@@ -9,7 +9,7 @@ and a hand-designed evaluation function. All bonus features are included.
 > Team: Ahmed Ayman Ismael  2200853
 >  Eyad Wael Ghanem  2201572
 >  Karim Bakr Ragab  2200329
->  Mohamed Alaa Shawky  2200289
+>  Mohamed Alaa Eldin Shawky  2200289
 
 
 ![menu](docs/screenshots/01_menu.png)
